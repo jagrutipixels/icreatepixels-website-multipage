@@ -1,0 +1,46 @@
+/**
+ * @license
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
+import { HelmetProvider } from 'react-helmet-async';
+import { Layout } from './components/layout/Layout';
+
+// Pages
+import Home from './pages/Home';
+import About from './pages/About';
+import Services from './pages/Services';
+import Portfolio from './pages/Portfolio';
+import Blog from './pages/Blog';
+import Contact from './pages/Contact';
+
+// Dynamic SEO Page
+import SEOServicePage from './pages/SEOServicePage';
+
+export default function App() {
+  return (
+    <HelmetProvider>
+      <Router>
+        <Routes>
+          <Route path="/" element={<Layout />}>
+            <Route index element={<Home />} />
+            <Route path="about" element={<Navigate to="/about-us" replace />} />
+            <Route path="about-us" element={<About />} />
+            
+            {/* The old services page route (if still needed independently) */}
+            <Route path="services" element={<Services />} />
+            
+            <Route path="portfolio" element={<Portfolio />} />
+            <Route path="blog" element={<Blog />} />
+            <Route path="contact" element={<Contact />} />
+            
+            {/* Dynamic SEO Route handles /production-house-navi-mumbai, /seo-agency-navi-mumbai, etc. */}
+            <Route path=":slug" element={<SEOServicePage />} />
+          </Route>
+        </Routes>
+      </Router>
+    </HelmetProvider>
+  );
+}
+
