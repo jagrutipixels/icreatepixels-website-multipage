@@ -8,6 +8,8 @@ import { useEffect, useState } from 'react';
 export default function Contact() {
   const location = useLocation();
   const [selectedService, setSelectedService] = useState('');
+  const [result, setResult] = useState('');
+  const [isSubmitting, setIsSubmitting] = useState(false);
 
   useEffect(() => {
     const params = new URLSearchParams(location.search);
@@ -16,6 +18,40 @@ export default function Contact() {
       setSelectedService(service);
     }
   }, [location]);
+
+  const onSubmit = async (event: React.FormEvent<HTMLFormElement>) => {
+    event.preventDefault();
+    setIsSubmitting(true);
+    setResult('Sending...');
+
+    const formData = new FormData(event.currentTarget);
+
+    // Replace this with your actual Web3Forms access key
+    formData.append('access_key', 'YOUR_ACCESS_KEY_HERE');
+
+    try {
+      const response = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        body: formData,
+      });
+
+      const data = await response.json();
+
+      if (data.success) {
+        setResult('Form submitted successfully! We will reply to you soon.');
+        event.currentTarget.reset();
+        setSelectedService('');
+      } else {
+        console.error('Error', data);
+        setResult(data.message || 'Something went wrong. Please try again.');
+      }
+    } catch (error) {
+      console.error('Error submitting form', error);
+      setResult('Failed to send request. Please check your connection and try again.');
+    } finally {
+      setIsSubmitting(false);
+    }
+  };
 
   return (
     <div className="pt-24 md:pt-32">
@@ -41,35 +77,37 @@ export default function Contact() {
             <AnimatedSection direction="right">
               <div className="glass p-8 md:p-12 rounded-3xl">
                 <h3 className="text-3xl font-display font-bold mb-8">Project Inquiry</h3>
-                <form className="space-y-6" onSubmit={(e) => e.preventDefault()}>
+                <form className="space-y-6" onSubmit={onSubmit}>
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                     <div className="space-y-2">
                        <label className="text-sm font-medium text-muted">Your Name</label>
-                       <input type="text" className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-accent transition-colors" placeholder="John Doe" />
+                       <input type="text" name="name" required className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-accent transition-colors" placeholder="John Doe" />
                     </div>
                     <div className="space-y-2">
                        <label className="text-sm font-medium text-muted">Business/Brand Name</label>
-                       <input type="text" className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-accent transition-colors" placeholder="Acme Corp" />
+                       <input type="text" name="business" className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-accent transition-colors" placeholder="Acme Corp" />
                     </div>
                   </div>
                   
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                     <div className="space-y-2">
                        <label className="text-sm font-medium text-muted">Email Address</label>
-                       <input type="email" className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-accent transition-colors" placeholder="john@example.com" />
+                       <input type="email" name="email" required className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-accent transition-colors" placeholder="john@example.com" />
                     </div>
                     <div className="space-y-2">
                        <label className="text-sm font-medium text-muted">Phone Number</label>
-                       <input type="tel" className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-accent transition-colors" placeholder="+91 98765 43210" />
+                       <input type="tel" name="phone" className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-accent transition-colors" placeholder="+91 98765 43210" />
                     </div>
                   </div>
 
                   <div className="space-y-2">
                      <label className="text-sm font-medium text-muted">Service Required</label>
                      <select 
+                        name="service"
                         className="w-full bg-[#1A1A1A] border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-accent transition-colors appearance-none"
                         value={selectedService}
                         onChange={(e) => setSelectedService(e.target.value)}
+                        required
                      >
                         <option value="">Select a service...</option>
                         <option value="Video Production">Video Production</option>
@@ -85,13 +123,23 @@ export default function Contact() {
                   <div className="space-y-2">
                      <label className="text-sm font-medium text-muted">Project Details & Budget Range</label>
                      <textarea 
+                        name="message"
                         rows={4} 
+                        required
                         className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-accent transition-colors resize-none" 
                         placeholder="Tell us about your goals..."
                      ></textarea>
                   </div>
 
-                  <Button type="submit" className="w-full" size="lg">Submit Inquiry</Button>
+                  <Button type="submit" className="w-full" size="lg" disabled={isSubmitting}>
+                    {isSubmitting ? 'Sending...' : 'Submit Inquiry'}
+                  </Button>
+                  
+                  {result && (
+                    <div className={`mt-4 text-center p-3 rounded-xl border ${result.includes('successfully') ? 'bg-green-500/10 text-green-500 border-green-500/20' : 'bg-accent/10 text-accent border-accent/20'}`}>
+                      {result}
+                    </div>
+                  )}
                 </form>
               </div>
             </AnimatedSection>

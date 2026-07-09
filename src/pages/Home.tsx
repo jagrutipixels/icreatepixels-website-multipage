@@ -63,8 +63,8 @@ export default function Home() {
   return (
     <div ref={containerRef} className="bg-[#050505] text-foreground selection:bg-accent selection:text-white pb-0 font-sans leading-relaxed">
       <SEO 
-        title="Production House in Navi Mumbai | Video Production & Marketing Agency | iCreatePixels" 
-        description="iCreatePixels is a leading Production House in Navi Mumbai offering video production, product photography, social media marketing, SEO, website development and brand growth solutions."
+        title="Production House Navi Mumbai | Video & Marketing Agency" 
+        description="Top Production House in Navi Mumbai offering video production, product photography, social media, SEO, and website development services."
         keywords="Production House Navi Mumbai, Video Production Navi Mumbai, Creative Agency, Product Photography, SEO services Vashi"
         schema={[localBusinessSchema, faqSchema]}
       />
@@ -113,7 +113,7 @@ export default function Home() {
                <div className="max-w-2xl">
                   <h2 className="text-4xl md:text-5xl font-display font-black uppercase tracking-tighter mb-4">How We Scale Your Brand</h2>
                   <p className="text-black/80 font-medium text-lg leading-relaxed">
-                     In 40 seconds: We stop the scroll, capture attention, and convert clicks into revenue. We fuse premium visual production with aggressive digital marketing to make your business the premium choice in your market.
+                     We stop the scroll, capture attention, and convert clicks into revenue. We fuse premium visual production with aggressive digital marketing to make your business the premium choice in your market.
                   </p>
                </div>
                <Link to="/portfolio" className="inline-flex items-center gap-3 bg-black text-white px-8 py-4 font-bold uppercase tracking-wider text-sm hover:bg-white hover:text-black transition-colors border border-black group">

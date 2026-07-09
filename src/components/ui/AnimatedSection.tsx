@@ -1,11 +1,12 @@
 import { motion, useInView } from 'motion/react';
-import { useRef } from 'react';
+import React, { useRef } from 'react';
 
 interface AnimatedSectionProps {
   children: React.ReactNode;
   className?: string;
   delay?: number;
   direction?: 'up' | 'down' | 'left' | 'right' | 'none';
+  key?: React.Key;
 }
 
 export function AnimatedSection({
