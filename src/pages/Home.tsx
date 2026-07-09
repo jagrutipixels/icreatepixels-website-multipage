@@ -1,7 +1,7 @@
 import { SEO } from '../components/SEO';
 import { motion, useScroll, useTransform, AnimatePresence } from 'motion/react';
 import { useRef, useState, useEffect } from 'react';
-import { Play, ArrowRight, Video, Camera, Mic, Megaphone, Globe, LayoutTemplate, Plus, Minus, Star, MapPin, Zap, Navigation, Crosshair } from 'lucide-react';
+import { Play, ArrowRight, Video, Camera, Mic, Megaphone, Globe, LayoutTemplate, Plus, Minus, Star, MapPin, Zap, Navigation, Crosshair, Instagram, ExternalLink } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 export default function Home() {
@@ -18,10 +18,10 @@ export default function Home() {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
     "name": "iCreatePixels",
-    "image": "https://images.unsplash.com/photo-1590159624536-e0ce114251ba?auto=format&fit=crop&q=80&w=1200",
+    "image": "https://raw.githubusercontent.com/jagrutipixels/pixels/2a4100de1fb6b50a220f0ca500322b2a91316285/logo_white.png",
     "@id": "",
-    "url": "https://icreatepixels.com",
-    "telephone": "+919876543210",
+    "url": "https://icreatepixels.in",
+    "telephone": "+917400310443",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "Sector 17, Vashi",
@@ -71,16 +71,13 @@ export default function Home() {
       
       {/* Avant-Garde Hero */}
       <section className="relative h-[110vh] min-h-[800px] w-full flex flex-col justify-end pb-24 px-6 lg:px-12 overflow-hidden bg-black border-b border-white/10">
-        <motion.div style={{ y }} className="absolute inset-0 z-0 opacity-40">
-           <video 
-              autoPlay 
-              loop 
-              muted 
-              playsInline
-              className="w-full h-full object-cover filter grayscale contrast-125 mix-blend-screen"
-              poster="https://images.unsplash.com/photo-1590159624536-e0ce114251ba?auto=format&fit=crop&q=80&w=2500"
-            />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#050505] via-[#050505]/80 to-transparent z-10" />
+        <motion.div style={{ y }} className="absolute inset-0 z-0">
+          <img 
+            src="https://lh3.googleusercontent.com/d/1TCVkWWbY0Q84TvCbmcwHoNYaQ39khlqL"
+            alt="Hero Background"
+            className="w-full h-full object-cover filter contrast-125 opacity-40"
+          />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#050505] via-[#050505]/60 to-transparent z-10" />
         </motion.div>
 
         <div className="relative z-20 max-w-7xl mx-auto w-full">
@@ -148,7 +145,7 @@ export default function Home() {
       </section>
 
       {/* Our Capabilities - Clean & Scannable */}
-      <section className="py-24 bg-[#050505]">
+      <section className="py-16 md:py-24 bg-[#050505]">
          <div className="max-w-7xl mx-auto px-6 lg:px-12">
             <h2 className="text-4xl md:text-5xl font-display font-black uppercase tracking-tighter mb-16 text-center">Core Capabilities</h2>
             
@@ -192,20 +189,20 @@ export default function Home() {
       </section>
 
       {/* Featured Projects Portfolio */}
-      <section className="py-24 bg-[#0a0a0a] border-y border-white/5">
+      <section className="py-16 md:py-24 bg-[#0a0a0a] border-y border-white/5">
          <div className="max-w-7xl mx-auto px-6 lg:px-12">
             <h2 className="text-4xl md:text-6xl font-display font-black uppercase tracking-tighter mb-16 text-center">Our Featured Projects</h2>
             
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                {[
-                  { title: 'Aer Luxe Real Estate', cat: 'Video Production', location: 'CBD Belapur', img: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&q=80' },
-                  { title: 'TechNova Corporate', cat: 'Brand Film & Website', location: 'Vashi', img: 'https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&q=80' },
-                  { title: 'Brew Coffee Roasters', cat: 'Product Photography', location: 'Nerul', img: 'https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=800&q=80' },
-                  { title: 'Glow Cosmetics', cat: 'Social Media Marketing', location: 'Navi Mumbai', img: 'https://images.unsplash.com/photo-1522335789203-aabd1fc54c28?w=800&q=80' },
-                  { title: 'Urban Gym Plus', cat: 'Local SEO Strategy', location: 'Kharghar', img: 'https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&q=80' },
-                  { title: 'K-Industries', cat: 'B2B Corporate Video', location: 'Panvel', img: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=800&q=80' }
+                  { title: 'Bhadipa Viral Content', cat: 'Video Production', location: 'Navi Mumbai', img: 'https://img.youtube.com/vi/mtdVqpPFJkk/maxresdefault.jpg', link: 'https://www.youtube.com/watch?v=mtdVqpPFJkk&list=RDmtdVqpPFJkk&start_radio=1' },
+                  { title: 'Puppycuddles Experience', cat: 'Social Media Management', location: 'Mumbai', img: 'https://raw.githubusercontent.com/jagrutipixels/Icreatepixels-Portfolio/5923419598a5eeff86d46dff83f1f2be50c378cd/ChatGPT%20Image%20Apr%209%2C%202026%2C%2006_19_56%20PM.png', link: 'https://www.instagram.com/puppycuddles_mumbai/?hl=en' },
+                  { title: 'Savoir Studio', cat: 'E-commerce Website', location: 'Global', img: 'https://raw.githubusercontent.com/jagrutipixels/pixels/9acf4bd49cf1580f8e8d0cb4e4c49acf84e93880/savoir.jpg', link: 'https://www.ssbykmw.com/' },
+                  { title: 'Bharat Realty Showcase', cat: 'Real Estate Production', location: 'Navi Mumbai', img: 'https://raw.githubusercontent.com/jagrutipixels/Icreatepixels-Portfolio/3b8c4278cf6ecbc618fe5eef54170856797cd9ae/ChatGPT%20Image%20Apr%209%2C%202026%2C%2006_21_20%20PM.png', link: '#' },
+                  { title: 'Tech EV Launch', cat: 'Website & Launch', location: 'India', img: 'https://raw.githubusercontent.com/jagrutipixels/pixels/d83e7276207c5022b98a652205fd257d5e6d0449/tech.jpg', link: 'https://candid-pegasus-1f86d2.netlify.app/#/' },
+                  { title: 'DBN D2C Brand', cat: 'Brand Website', location: 'India', img: 'https://raw.githubusercontent.com/jagrutipixels/pixels/2b0e06602bed3b04510ba467b5e0b5ab7e2d0bb1/dbn.jpg', link: 'https://icretepixels.vercel.app/' }
                ].map((work, i) => (
-                  <div key={i} className="group relative overflow-hidden bg-black aspect-[4/5] md:aspect-square flex flex-col justify-end p-6 border border-white/10 hover:border-accent transition-colors">
+                  <a href={work.link} target={work.link !== '#' ? "_blank" : "_self"} rel="noreferrer" key={i} className="group relative overflow-hidden bg-black aspect-[4/5] md:aspect-square flex flex-col justify-end p-6 border border-white/10 hover:border-accent transition-colors block">
                      <img src={work.img} alt={work.title} className="absolute inset-0 w-full h-full object-cover opacity-50 group-hover:opacity-30 group-hover:scale-110 transition-all duration-700 grayscale" />
                      <div className="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent" />
                      <div className="relative z-10 translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
@@ -213,14 +210,14 @@ export default function Home() {
                         <h3 className="text-2xl font-display font-bold uppercase tracking-tighter text-white mb-2">{work.title}</h3>
                         <p className="text-white/60 text-sm">{work.cat}</p>
                      </div>
-                  </div>
+                  </a>
                ))}
             </div>
          </div>
       </section>
 
       {/* Why Businesses Choose Us & Industries */}
-      <section className="py-24 max-w-7xl mx-auto px-6 lg:px-12">
+      <section className="py-16 md:py-24 max-w-7xl mx-auto px-6 lg:px-12">
          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16">
             <div>
                <h2 className="text-3xl md:text-5xl font-display font-bold uppercase tracking-tighter mb-8 max-w-md">Why Brands Trust <span className="text-accent">iCreatePixels</span></h2>
@@ -247,7 +244,7 @@ export default function Home() {
                </div>
             </div>
 
-            <div className="bg-[#0a0a0a] p-10 border border-white/5 relative">
+            <div className="bg-[#0a0a0a] p-6 md:p-10 border border-white/5 relative">
                <h2 className="text-2xl font-display font-bold uppercase tracking-tight mb-6">Industries We Dominate</h2>
                
                <ul className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-4 mb-8">
@@ -269,7 +266,7 @@ export default function Home() {
       </section>
 
       {/* Testimonials */}
-      <section className="py-24 bg-black border-y border-white/5 overflow-hidden">
+      <section className="py-16 md:py-24 bg-black border-y border-white/5 overflow-hidden">
          <div className="max-w-7xl mx-auto px-6 lg:px-12">
             <h2 className="text-center text-sm font-bold uppercase tracking-[0.2em] text-accent mb-4">Client Validation</h2>
             <h3 className="text-center text-4xl md:text-5xl font-display font-bold uppercase tracking-tighter mb-16">The Market Speaks</h3>
@@ -296,7 +293,7 @@ export default function Home() {
       </section>
 
       {/* Frequently Asked Questions */}
-      <section className="py-24 max-w-4xl mx-auto px-6 lg:px-12">
+      <section className="py-16 md:py-24 max-w-4xl mx-auto px-6 lg:px-12">
          <div className="text-center mb-16">
             <h2 className="text-4xl md:text-5xl font-display font-bold uppercase tracking-tighter mb-6">Frequently Asked Questions</h2>
             <p className="text-white/50 text-lg">Clarity over chaos. Here is what you need to know.</p>
@@ -337,6 +334,98 @@ export default function Home() {
                   </AnimatePresence>
                </div>
             ))}
+         </div>
+      </section>
+
+      {/* Instagram Integration */}
+      <section className="py-16 md:py-24 max-w-7xl mx-auto px-6 lg:px-12 border-t border-white/10">
+         <div className="flex flex-col md:flex-row items-center justify-between gap-12">
+            <div className="max-w-xl">
+               <div className="inline-flex items-center justify-center w-16 h-16 rounded-full bg-gradient-to-tr from-[#f09433] via-[#dc2743] to-[#bc1888] mb-8">
+                  <Instagram className="w-8 h-8 text-white" />
+               </div>
+               <h2 className="text-4xl md:text-5xl font-display font-bold uppercase tracking-tighter mb-6">
+                  Follow Our Journey
+               </h2>
+               <p className="text-white/60 text-lg md:text-xl leading-relaxed mb-8">
+                  Get a behind-the-scenes look at our production process, recent shoots, and daily inspiration on our Instagram. Join the community.
+               </p>
+               <a 
+                  href="https://www.instagram.com/icreatepixels/" 
+                  target="_blank" 
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-3 bg-white text-black font-bold uppercase tracking-wider text-sm py-4 px-8 hover:bg-accent hover:text-white transition-colors duration-300"
+               >
+                  @icreatepixels <ExternalLink className="w-4 h-4" />
+               </a>
+            </div>
+            
+            <div className="w-full md:w-1/2 relative group">
+               <div className="absolute inset-0 bg-gradient-to-tr from-[#f09433] via-[#dc2743] to-[#bc1888] rounded-2xl blur-2xl opacity-20 group-hover:opacity-40 transition-opacity duration-500"></div>
+               <div className="relative block bg-[#0a0a0a] border border-white/10 rounded-2xl p-4 transition-transform duration-500 group-hover:-translate-y-2">
+                  <a 
+                     href="https://www.instagram.com/icreatepixels/" 
+                     target="_blank" 
+                     rel="noreferrer"
+                     className="flex items-center gap-4 mb-6 p-2 hover:opacity-80 transition-opacity"
+                  >
+                     <div className="w-12 h-12 rounded-full bg-gradient-to-tr from-[#f09433] via-[#dc2743] to-[#bc1888] p-[2px]">
+                        <div className="w-full h-full bg-black rounded-full flex items-center justify-center">
+                           <img 
+                              src="https://raw.githubusercontent.com/jagrutipixels/pixels/2a4100de1fb6b50a220f0ca500322b2a91316285/logo_white.png" 
+                              alt="iCreatePixels Logo" 
+                              className="w-8 h-8 object-contain"
+                           />
+                        </div>
+                     </div>
+                     <div>
+                        <h3 className="font-bold text-white tracking-wide">icreatepixels</h3>
+                        <p className="text-white/50 text-sm">Navi Mumbai</p>
+                     </div>
+                     <div className="ml-auto">
+                        <span className="bg-gradient-to-tr from-[#f09433] to-[#bc1888] text-white text-xs font-bold px-5 py-2 rounded-full shadow-lg">Follow</span>
+                     </div>
+                  </a>
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                     <a href="https://www.instagram.com/p/DWOc1TiCMGh/" target="_blank" rel="noreferrer" className="aspect-[4/5] bg-white/5 rounded-lg overflow-hidden relative group/post">
+                        <div className="absolute top-2 right-2 z-20">
+                           <Video className="w-5 h-5 text-white drop-shadow-md" />
+                        </div>
+                        <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover/post:opacity-100 bg-black/60 transition-opacity z-10">
+                           <Play className="w-12 h-12 text-white fill-white" />
+                        </div>
+                        <img src={`${import.meta.env.BASE_URL}instagram/1.jpg`} alt="Recent Reel" className="w-full h-full object-cover group-hover/post:scale-105 transition-transform duration-500" />
+                     </a>
+                     <a href="https://www.instagram.com/p/DVGmRPTiO1r/" target="_blank" rel="noreferrer" className="aspect-[4/5] bg-white/5 rounded-lg overflow-hidden relative group/post">
+                        <div className="absolute top-2 right-2 z-20">
+                           <Video className="w-5 h-5 text-white drop-shadow-md" />
+                        </div>
+                        <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover/post:opacity-100 bg-black/60 transition-opacity z-10">
+                           <Play className="w-12 h-12 text-white fill-white" />
+                        </div>
+                        <img src={`${import.meta.env.BASE_URL}instagram/2.jpg`} alt="Production Set" className="w-full h-full object-cover group-hover/post:scale-105 transition-transform duration-500" />
+                     </a>
+                     <a href="https://www.instagram.com/p/DVs9fzIk2YP/" target="_blank" rel="noreferrer" className="aspect-[4/5] bg-white/5 rounded-lg overflow-hidden relative group/post">
+                        <div className="absolute top-2 right-2 z-20">
+                           <Video className="w-5 h-5 text-white drop-shadow-md" />
+                        </div>
+                        <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover/post:opacity-100 bg-black/60 transition-opacity z-10">
+                           <Play className="w-12 h-12 text-white fill-white" />
+                        </div>
+                        <img src={`${import.meta.env.BASE_URL}instagram/3.jpg`} alt="Creative Content" className="w-full h-full object-cover group-hover/post:scale-105 transition-transform duration-500" />
+                     </a>
+                     <a href="https://www.instagram.com/p/DYyP_3UzASx/" target="_blank" rel="noreferrer" className="aspect-[4/5] bg-white/5 rounded-lg overflow-hidden relative group/post">
+                        <div className="absolute top-2 right-2 z-20">
+                           <Video className="w-5 h-5 text-white drop-shadow-md" />
+                        </div>
+                        <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover/post:opacity-100 bg-black/60 transition-opacity z-10">
+                           <Play className="w-12 h-12 text-white fill-white" />
+                        </div>
+                        <img src={`${import.meta.env.BASE_URL}instagram/4.jpg`} alt="Workspace" className="w-full h-full object-cover group-hover/post:scale-105 transition-transform duration-500" />
+                     </a>
+                  </div>
+               </div>
+            </div>
          </div>
       </section>
 

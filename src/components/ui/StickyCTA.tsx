@@ -1,21 +1,29 @@
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import { ArrowRight, X } from 'lucide-react';
 
 export function StickyCTA() {
   const [isVisible, setIsVisible] = useState(false);
   const [isDismissed, setIsDismissed] = useState(false);
+  const location = useLocation();
 
   useEffect(() => {
-    if (isDismissed) return;
+    if (isDismissed || location.pathname !== '/') {
+      setIsVisible(false);
+      return;
+    }
 
     const timer = setTimeout(() => {
       setIsVisible(true);
     }, 5000);
 
     return () => clearTimeout(timer);
-  }, [isDismissed]);
+  }, [isDismissed, location.pathname]);
+
+  if (location.pathname !== '/') {
+    return null;
+  }
 
   return (
     <AnimatePresence>

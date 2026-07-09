@@ -25,11 +25,10 @@ export function Navbar() {
 
   const navLinks = [
     { name: 'Home', path: '/' },
-    { name: 'Production', path: '/production-house-navi-mumbai' },
-    { name: 'Marketing', path: '/social-media-marketing-navi-mumbai' },
+    { name: 'Production', path: '/production' },
+    { name: 'Marketing', path: '/marketing' },
     { name: 'Portfolio', path: '/portfolio' },
     { name: 'About', path: '/about-us' },
-    { name: 'Blog', path: '/blog' },
   ];
 
   return (
@@ -40,12 +39,7 @@ export function Navbar() {
     >
       <div className="max-w-7xl mx-auto px-6 lg:px-8 flex items-center justify-between">
         <Link to="/" className="flex items-center gap-2 group">
-          <div className="w-10 h-10 bg-accent rounded-full flex items-center justify-center group-hover:scale-105 transition-transform">
-            <Play className="w-5 h-5 text-white fill-current ml-1" />
-          </div>
-          <span className="font-display font-bold text-xl tracking-tight">
-            iCreate<span className="text-accent">Pixels</span>
-          </span>
+          <img src="https://raw.githubusercontent.com/jagrutipixels/pixels/2a4100de1fb6b50a220f0ca500322b2a91316285/logo_white.png" alt="iCreatePixels Logo" className="h-14 md:h-16 w-auto object-contain" />
         </Link>
         
         {/* Desktop Nav */}

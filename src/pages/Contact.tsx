@@ -3,7 +3,7 @@ import { AnimatedSection } from '../components/ui/AnimatedSection';
 import { Button } from '../components/ui/Button';
 import { MapPin, Phone, Mail, Clock } from 'lucide-react';
 import { useLocation } from 'react-router-dom';
-import { useEffect, useState } from 'react';
+import React, { useEffect, useState } from 'react';
 
 export default function Contact() {
   const location = useLocation();
@@ -26,12 +26,16 @@ export default function Contact() {
 
     const formData = new FormData(event.currentTarget);
 
-    // Replace this with your actual Web3Forms access key
-    formData.append('access_key', 'YOUR_ACCESS_KEY_HERE');
+    formData.append('access_key', '4697695a-87d9-4156-87cb-55969daff703');
+    formData.append('subject', 'New Project Inquiry from icreatepixels');
+    formData.append('botcheck', 'false');
 
     try {
       const response = await fetch('https://api.web3forms.com/submit', {
         method: 'POST',
+        headers: {
+          "Accept": "application/json",
+        },
         body: formData,
       });
 
@@ -163,17 +167,18 @@ export default function Contact() {
                          <Phone className="w-5 h-5 text-accent" />
                       </div>
                       <div>
-                        <h4 className="font-bold mb-1">Phone</h4>
-                        <p className="text-muted">+91 98765 43210<br/>+91 91234 56789</p>
+                        <h4 className="font-bold mb-1">Phone / WhatsApp</h4>
+                        <p className="text-muted">+91 74003 10443</p>
                       </div>
                     </div>
+
                     <div className="flex items-start gap-4">
                       <div className="w-12 h-12 rounded-full bg-surface flex items-center justify-center shrink-0">
                          <Mail className="w-5 h-5 text-accent" />
                       </div>
                       <div>
                         <h4 className="font-bold mb-1">Email</h4>
-                        <p className="text-muted">hello@icreatepixels.com<br/>careers@icreatepixels.com</p>
+                        <p className="text-muted">abhishek@icreatepixels.in</p>
                       </div>
                     </div>
                  </div>
@@ -182,7 +187,7 @@ export default function Contact() {
                <div className="relative h-64 rounded-3xl overflow-hidden glass p-2">
                  {/* Mock Google Map - just an aesthetic visual for the prompt requirements, an actual map iframe would go here */}
                  <div className="absolute inset-2 rounded-2xl bg-surface overflow-hidden flex items-center justify-center text-muted">
-                    <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?w=800&q=80" alt="Map View" className="w-full h-full object-cover opacity-30 grayscale" />
+                    <div className="w-full h-full bg-white/5 flex items-center justify-center opacity-30 grayscale" />
                     <div className="absolute flex flex-col items-center">
                        <MapPin className="w-8 h-8 text-accent mb-2 drop-shadow-lg" />
                        <span className="font-bold text-white bg-background/80 px-3 py-1 rounded-full text-sm">iCreatePixels Studio</span>

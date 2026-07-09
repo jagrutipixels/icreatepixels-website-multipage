@@ -8,24 +8,19 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
           <div className="space-y-6">
              <Link to="/" className="flex items-center gap-2 group">
-              <div className="w-8 h-8 bg-accent rounded-full flex items-center justify-center">
-                <Play className="w-4 h-4 text-white fill-current ml-0.5" />
-              </div>
-              <span className="font-display font-bold text-xl tracking-tight">
-                iCreate<span className="text-accent">Pixels</span>
-              </span>
+              <img src="https://raw.githubusercontent.com/jagrutipixels/pixels/2a4100de1fb6b50a220f0ca500322b2a91316285/logo_white.png" alt="iCreatePixels Logo" className="h-14 md:h-16 w-auto object-contain" />
             </Link>
             <p className="text-muted leading-relaxed">
               Navi Mumbai's premium creative production house & growth agency. We combine cinematic storytelling with digital growth strategies to scale your brand.
             </p>
             <div className="flex items-center gap-4">
-              <a href="https://instagram.com" target="_blank" rel="noreferrer" className="w-10 h-10 rounded-full glass flex items-center justify-center glass-hover text-muted hover:text-white">
+              <a href="https://www.instagram.com/icreatepixels/" target="_blank" rel="noreferrer" className="w-10 h-10 rounded-full glass flex items-center justify-center glass-hover text-muted hover:text-white">
                 <Instagram className="w-5 h-5" />
               </a>
-              <a href="https://youtube.com" target="_blank" rel="noreferrer" className="w-10 h-10 rounded-full glass flex items-center justify-center glass-hover text-muted hover:text-white">
+              <a href="https://www.youtube.com/@icreatepixels" target="_blank" rel="noreferrer" className="w-10 h-10 rounded-full glass flex items-center justify-center glass-hover text-muted hover:text-white">
                 <Youtube className="w-5 h-5" />
               </a>
-              <a href="https://linkedin.com" target="_blank" rel="noreferrer" className="w-10 h-10 rounded-full glass flex items-center justify-center glass-hover text-muted hover:text-white">
+              <a href="https://in.linkedin.com/in/icreatepixels" target="_blank" rel="noreferrer" className="w-10 h-10 rounded-full glass flex items-center justify-center glass-hover text-muted hover:text-white">
                 <Linkedin className="w-5 h-5" />
               </a>
             </div>
@@ -48,7 +43,6 @@ export function Footer() {
             <ul className="space-y-4">
               <li><Link to="/about" className="text-muted hover:text-accent transition-colors">About Us</Link></li>
               <li><Link to="/portfolio" className="text-muted hover:text-accent transition-colors">Our Portfolio</Link></li>
-              <li><Link to="/blog" className="text-muted hover:text-accent transition-colors">Insights & Blog</Link></li>
               <li><Link to="/contact" className="text-muted hover:text-accent transition-colors">Contact Us</Link></li>
             </ul>
           </div>
@@ -62,11 +56,11 @@ export function Footer() {
               </li>
               <li className="flex items-center gap-3 text-muted">
                 <Phone className="w-5 h-5 text-accent shrink-0" />
-                <a href="tel:+919876543210" className="hover:text-accent transition-colors">+91 98765 43210</a>
+                <a href="tel:+917400310443" className="hover:text-accent transition-colors">+91 74003 10443</a>
               </li>
               <li className="flex items-center gap-3 text-muted">
                 <Mail className="w-5 h-5 text-accent shrink-0" />
-                <a href="mailto:hello@icreatepixels.com" className="hover:text-accent transition-colors">hello@icreatepixels.com</a>
+                <a href="mailto:abhishek@icreatepixels.in" className="hover:text-accent transition-colors">abhishek@icreatepixels.in</a>
               </li>
             </ul>
           </div>

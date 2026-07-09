@@ -11,7 +11,8 @@ export default function Services() {
       title: "Video Production",
       desc: "Commercial films, corporate videos, and cinematic brand stories that captivate your audience.",
       benefits: ["High-retention editing", "Netflix-approved cinema cameras", "Color grading & sound design"],
-      deliverables: ["Commercial Films", "Corporate Videos", "Social Media Reels", "Drone Shoots"]
+      deliverables: ["Commercial Films", "Corporate Videos", "Social Media Reels", "Drone Shoots"],
+      slug: "/video-production-company-navi-mumbai"
     },
     {
       id: "product-photography",
@@ -19,7 +20,8 @@ export default function Services() {
       title: "Product Photography",
       desc: "High-end product photography designed to increase conversion rates for E-commerce & D2C brands.",
       benefits: ["Advanced studio lighting", "Prop styling", "High-resolution retouching"],
-      deliverables: ["Amazon Listings", "E-commerce Photography", "Creative Product Shoots", "Catalog Photography"]
+      deliverables: ["Amazon Listings", "E-commerce Photography", "Creative Product Shoots", "Catalog Photography"],
+      slug: "/product-photography-navi-mumbai"
     },
     {
       id: "podcast-production",
@@ -27,7 +29,8 @@ export default function Services() {
       title: "Podcast Production",
       desc: "Professional studio setup, recording, and editing for audio and video podcasts.",
       benefits: ["Broadcast quality audio", "Multi-cam video setup", "Seamless post-production"],
-      deliverables: ["Podcast Recording", "Full Editing", "Distribution Strategy", "Studio Setup Consultation"]
+      deliverables: ["Podcast Recording", "Full Editing", "Distribution Strategy", "Studio Setup Consultation"],
+      slug: "/podcast-production-navi-mumbai"
     },
     {
       id: "social-media",
@@ -35,7 +38,8 @@ export default function Services() {
       title: "Social Media Marketing",
       desc: "Data-driven organic and paid social media campaigns that build community and drive sales.",
       benefits: ["Viral-optimized scripts", "Trend analysis", "Consistent posting schedule"],
-      deliverables: ["Instagram Management", "Content Creation", "Campaign Strategy", "Reels Production"]
+      deliverables: ["Instagram Management", "Content Creation", "Campaign Strategy", "Reels Production"],
+      slug: "/social-media-marketing-navi-mumbai"
     },
     {
       id: "seo-services",
@@ -43,7 +47,8 @@ export default function Services() {
       title: "SEO Services",
       desc: "Dominate Google search results in Navi Mumbai and beyond with our technical and content SEO strategies.",
       benefits: ["Keyword gap analysis", "Backlink building", "Speed optimization"],
-      deliverables: ["Local SEO", "Technical SEO", "On-Page SEO", "Content Strategy"]
+      deliverables: ["Local SEO", "Technical SEO", "On-Page SEO", "Content Strategy"],
+      slug: "/seo-agency-navi-mumbai"
     },
     {
       id: "web-development",
@@ -51,7 +56,8 @@ export default function Services() {
       title: "Website Development",
       desc: "Lightning-fast, highly-converting premium websites built with modern frameworks.",
       benefits: ["Mobile-first design", "Core Web Vitals optimized", "Custom UI/UX animation"],
-      deliverables: ["Business Websites", "Landing Pages", "Corporate Websites", "SEO Optimized Web Apps"]
+      deliverables: ["Business Websites", "Landing Pages", "Corporate Websites", "SEO Optimized Web Apps"],
+      slug: "/website-development-company-navi-mumbai"
     }
   ];
 
@@ -80,7 +86,7 @@ export default function Services() {
                 <div className="w-full lg:w-1/2">
                   <div className="aspect-video w-full rounded-2xl glass p-2 overflow-hidden relative group">
                     <img 
-                      src={`https://images.unsplash.com/photo-${idx === 0 ? '1601506521937-0121a7fc2a6b' : idx === 1 ? '1527015697200-85f2f4ce237c' : idx===2 ? '1589903308904-1010c2294adc' : idx===3 ? '1611162617213-7d7a39e9b1d7' : idx===4 ? '1551288049-bebda4e38f71' : '1498050108023-c5249f4df085'}?w=800&q=80`}
+                      src={idx === 0 ? 'https://img.youtube.com/vi/UYhxcfgainM/maxresdefault.jpg' : idx === 1 ? 'https://img.youtube.com/vi/mtdVqpPFJkk/maxresdefault.jpg' : idx===2 ? 'https://raw.githubusercontent.com/jagrutipixels/Icreatepixels-Portfolio/5923419598a5eeff86d46dff83f1f2be50c378cd/ChatGPT%20Image%20Apr%209%2C%202026%2C%2006_19_56%20PM.png' : idx===3 ? 'https://raw.githubusercontent.com/jagrutipixels/pixels/d83e7276207c5022b98a652205fd257d5e6d0449/tech.jpg' : idx===4 ? 'https://raw.githubusercontent.com/jagrutipixels/pixels/9acf4bd49cf1580f8e8d0cb4e4c49acf84e93880/savoir.jpg' : 'https://raw.githubusercontent.com/jagrutipixels/pixels/2b0e06602bed3b04510ba467b5e0b5ab7e2d0bb1/dbn.jpg'}
                       alt={service.title}
                       className="w-full h-full object-cover rounded-xl filter grayscale group-hover:grayscale-0 transition-all duration-700 group-hover:scale-105"
                     />
@@ -116,7 +122,7 @@ export default function Services() {
                     </div>
                   </div>
 
-                  <Button href={`/contact?service=${encodeURIComponent(service.title)}`}>Inquire About {service.title}</Button>
+                  <Button href={service.slug}>Explore {service.title}</Button>
                 </div>
 
               </div>
@@ -126,7 +132,7 @@ export default function Services() {
       </section>
 
       {/* Process Section */}
-      <section className="py-32 bg-surface border-t border-white/5">
+      <section className="py-20 md:py-32 bg-surface border-t border-white/5">
         <div className="max-w-7xl mx-auto px-6 lg:px-8 text-center">
             <AnimatedSection>
                 <h2 className="text-4xl font-display font-bold mb-16">The iCreatePixels Process</h2>

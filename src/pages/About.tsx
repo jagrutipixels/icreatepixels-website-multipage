@@ -24,10 +24,17 @@ export default function About() {
       />
 
       {/* Hero Section */}
-      <section className="relative pt-40 pb-24 px-6 lg:px-12 border-b border-white/5 bg-black overflow-hidden">
-         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-accent/20 via-[#050505]/80 to-[#050505] pointer-events-none" />
+      <section className="relative pt-40 pb-32 px-6 lg:px-12 border-b border-white/5 bg-black overflow-hidden h-[70vh] flex flex-col justify-center min-h-[500px]">
+         <div className="absolute inset-0 z-0 opacity-30">
+           <img 
+              src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1600&q=80"
+              alt="iCreatePixels Team"
+              className="w-full h-full object-cover filter grayscale contrast-125 mix-blend-screen"
+            />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#050505] via-[#050505]/80 to-[#050505]/30 z-10" />
+         </div>
          
-         <div className="max-w-4xl mx-auto relative z-10 text-center">
+         <div className="max-w-4xl mx-auto relative z-10 text-center mt-12">
             <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8 }}>
                <h1 className="text-4xl md:text-6xl lg:text-7xl font-display font-black uppercase tracking-tighter mb-8 text-white drop-shadow-2xl">About iCreatePixels</h1>
                <p className="text-xl md:text-2xl text-white/70 max-w-3xl mx-auto font-medium leading-relaxed">
@@ -38,7 +45,7 @@ export default function About() {
       </section>
 
       {/* Main Content */}
-      <section className="py-24 px-6 lg:px-12 bg-surface">
+      <section className="py-16 md:py-24 px-6 lg:px-12 bg-surface">
          <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-16">
             
             <div className="lg:col-span-8 space-y-24">
@@ -72,7 +79,7 @@ export default function About() {
                   <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
                      <div className="md:col-span-1 bg-black p-2 border border-white/10 rounded-xl overflow-hidden aspect-[3/4]">
                         <img 
-                           src="https://images.unsplash.com/photo-1556656793-08538906a9f8?w=800&q=80" 
+                           src="https://lh3.googleusercontent.com/d/11J133AtfmyuuDzgIgZ_FasN8V2hv6W84" 
                            alt="Abhishek Gujar - Founder of iCreatePixels" 
                            className="w-full h-full object-cover filter grayscale hover:grayscale-0 transition-all duration-700 rounded-lg"
                         />
