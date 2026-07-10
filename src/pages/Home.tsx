@@ -394,7 +394,7 @@ export default function Home() {
                         <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover/post:opacity-100 bg-black/60 transition-opacity z-10">
                            <Play className="w-12 h-12 text-white fill-white" />
                         </div>
-                        <img src={`${import.meta.env.BASE_URL}instagram/1.jpg`} alt="Recent Reel" className="w-full h-full object-cover group-hover/post:scale-105 transition-transform duration-500" />
+                        <img src="/instagram/1.jpg" alt="Recent Reel" className="w-full h-full object-cover group-hover/post:scale-105 transition-transform duration-500" />
                      </a>
                      <a href="https://www.instagram.com/p/DVGmRPTiO1r/" target="_blank" rel="noreferrer" className="aspect-[4/5] bg-white/5 rounded-lg overflow-hidden relative group/post">
                         <div className="absolute top-2 right-2 z-20">
@@ -403,7 +403,7 @@ export default function Home() {
                         <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover/post:opacity-100 bg-black/60 transition-opacity z-10">
                            <Play className="w-12 h-12 text-white fill-white" />
                         </div>
-                        <img src={`${import.meta.env.BASE_URL}instagram/2.jpg`} alt="Production Set" className="w-full h-full object-cover group-hover/post:scale-105 transition-transform duration-500" />
+                        <img src="/instagram/2.jpg" alt="Production Set" className="w-full h-full object-cover group-hover/post:scale-105 transition-transform duration-500" />
                      </a>
                      <a href="https://www.instagram.com/p/DVs9fzIk2YP/" target="_blank" rel="noreferrer" className="aspect-[4/5] bg-white/5 rounded-lg overflow-hidden relative group/post">
                         <div className="absolute top-2 right-2 z-20">
@@ -412,7 +412,7 @@ export default function Home() {
                         <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover/post:opacity-100 bg-black/60 transition-opacity z-10">
                            <Play className="w-12 h-12 text-white fill-white" />
                         </div>
-                        <img src={`${import.meta.env.BASE_URL}instagram/3.jpg`} alt="Creative Content" className="w-full h-full object-cover group-hover/post:scale-105 transition-transform duration-500" />
+                        <img src="/instagram/3.jpg" alt="Creative Content" className="w-full h-full object-cover group-hover/post:scale-105 transition-transform duration-500" />
                      </a>
                      <a href="https://www.instagram.com/p/DYyP_3UzASx/" target="_blank" rel="noreferrer" className="aspect-[4/5] bg-white/5 rounded-lg overflow-hidden relative group/post">
                         <div className="absolute top-2 right-2 z-20">
@@ -421,7 +421,7 @@ export default function Home() {
                         <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover/post:opacity-100 bg-black/60 transition-opacity z-10">
                            <Play className="w-12 h-12 text-white fill-white" />
                         </div>
-                        <img src={`${import.meta.env.BASE_URL}instagram/4.jpg`} alt="Workspace" className="w-full h-full object-cover group-hover/post:scale-105 transition-transform duration-500" />
+                        <img src="/instagram/4.jpg" alt="Workspace" className="w-full h-full object-cover group-hover/post:scale-105 transition-transform duration-500" />
                      </a>
                   </div>
                </div>
