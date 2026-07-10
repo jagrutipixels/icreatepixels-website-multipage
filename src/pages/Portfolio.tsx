@@ -39,12 +39,12 @@ export default function Portfolio() {
     },
     { 
       id: 4, 
-      title: 'Bharat Realty Showcase', 
-      category: 'Video Production', 
-      type: 'Real Estate Production',
-      image: 'https://raw.githubusercontent.com/jagrutipixels/Icreatepixels-Portfolio/3b8c4278cf6ecbc618fe5eef54170856797cd9ae/ChatGPT%20Image%20Apr%209%2C%202026%2C%2006_21_20%20PM.png',
-      description: 'A cinematic showcase of luxury living, utilizing FPV drones and motion control rigs.',
-      link: '#'
+      title: 'Nikita Gurnani Makeup', 
+      category: 'Websites', 
+      type: 'Makeup Artist Website',
+      image: 'https://drive.google.com/thumbnail?id=1uZQha2bv6_pDXpZZNxMKWZp-AlA_OwqT&sz=w1920',
+      description: 'A premium portfolio and booking website for a professional makeup artist.',
+      link: 'https://nikita-gurnani-website.vercel.app/'
     },
     { 
       id: 5, 
